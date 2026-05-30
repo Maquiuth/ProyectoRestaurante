@@ -1,0 +1,12 @@
+.container_admin {
+    padding-top: 150px;
+    text-align: center;
+}
+
+.admin-container-dashboard {
+    min-height: auto;
+}
+
+.btn-crear  { background-color: #2ecc71; }
+.btn-editar { background-color: #3498db; }
+.btn-salir  { background-color: #e67e22; }
